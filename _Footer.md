@@ -1,1 +1,1 @@
-Todos os direitos reservados!
+Boa viagem!
